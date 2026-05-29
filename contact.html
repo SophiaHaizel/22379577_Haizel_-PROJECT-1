@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Hub | Contact Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="logo">
+            <h1>Z-STORE</h1>
+        </div>
+        <nav role="navigation" aria-label="Main Navigation">
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="accessibility.html">Accessibility</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        
+        <section class="hero" style="padding: 30px 20px; margin-bottom: 30px;">
+            <h2>Contact Our Team</h2>
+            <p>Have an inquiry about stock allocations or logistical delivery schedules? Leave a message below.</p>
+        </section>
+
+        <section style="max-width: 600px; margin: 0 auto; background: #ffffff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #eeeeee;">
+            
+            <form action="#" method="POST" onsubmit="alert('Prototype form submission successful. Server-side pathways not required for this assignment.'); return false;">
+                
+                <div style="margin-bottom: 20px;">
+                    <label for="userName" style="display: block; font-weight: bold; margin-bottom: 8px; text-transform: uppercase; font-size: 12px; letter-spacing: 1px;">Full Name</label>
+                    <input type="text" id="userName" name="userName" required placeholder="Enter your full name" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 4px;">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label for="userEmail" style="display: block; font-weight: bold; margin-bottom: 8px; text-transform: uppercase; font-size: 12px; letter-spacing: 1px;">Email Address</label>
+                    <input type="email" id="userEmail" name="userEmail" required placeholder="name@example.com" style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 4px;">
+                </div>
+
+                <div style="margin-bottom: 25px;">
+                    <label for="userMessage" style="display: block; font-weight: bold; margin-bottom: 8px; text-transform: uppercase; font-size: 12px; letter-spacing: 1px;">Your Inquiry Message</label>
+                    <textarea id="userMessage" name="userMessage" rows="5" required placeholder="Type your core inquiry notes here..." style="width: 100%; padding: 12px; border: 1px solid #cccccc; border-radius: 4px; font-family: Arial, sans-serif; resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit" style="width: 100%; padding: 14px; background-color: #111111; color: #ffffff; border: none; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; border-radius: 4px; transition: background 0.2s;">Send Inquiry</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Z-Store Front-End Prototype. DCIT 209 Distance Project.</p>
+        <div class="social-links">
+            <a href="#" aria-label="Visit our Instagram feed">Instagram</a>
+            <a href="#" aria-label="Visit our TikTok channel">TikTok</a>
+        </div>
+    </footer>
+
+</body>
+</html>
